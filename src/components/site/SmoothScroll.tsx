@@ -16,9 +16,7 @@ export function SmoothScroll() {
       ]);
       if (cancelled) return;
       gsap.registerPlugin(ScrollTrigger);
-      const lenis = new Lenis({ lerp: 0.1, wheelMultiplier: 1 });
-      setLenis(lenis);
-      lenis.on("scroll", ScrollTrigger.update);
+const lenis = new Lenis({ lerp: 0.15, wheelMultiplier: 1.05 });      lenis.on("scroll", ScrollTrigger.update);
       const tick = (time: number) => lenis.raf(time * 1000);
       gsap.ticker.add(tick);
       gsap.ticker.lagSmoothing(0);

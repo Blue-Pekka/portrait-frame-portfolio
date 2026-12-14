@@ -1,4 +1,5 @@
-import { Award } from "lucide-react";
+
+import { Award, Globe2 } from "lucide-react";
 import { SectionHeading } from "./SectionHeading";
 import { academicHonours, timeline } from "@/content/portfolio";
 
@@ -22,7 +23,7 @@ export function Academics() {
           </ol>
 
           <div data-reveal className="rounded-md border border-border bg-card p-6 md:col-span-5 md:p-8">
-            <p className="ui-label text-primary">Honours</p>
+            <p className="ui-label text-primary">Academic honours</p>
             <ul className="mt-5 space-y-4">
               {academicHonours.map((h) => (
                 <li key={h} className="flex gap-3 text-lg leading-snug">
@@ -31,6 +32,34 @@ export function Academics() {
                 </li>
               ))}
             </ul>
+          </div>
+        </div>
+
+        {/* International recognition */}
+        <div data-reveal className="mt-8 rounded-md border border-border bg-card p-6 md:p-10">
+          <div className="flex flex-col gap-6 md:flex-row md:items-center md:justify-between">
+            <div className="max-w-3xl">
+              <p className="ui-label text-primary">International recognition · 2026</p>
+              <h3 className="display mt-3 text-3xl md:text-4xl">
+                Special Mention
+              </h3>
+              <p className="mt-3 text-lg text-muted-foreground">
+                D.A.R.E. International Youth Assembly 2026
+              </p>
+              <p className="mt-2 leading-relaxed text-muted-foreground">
+                Represented Switzerland in the United Nations General Assembly
+                (UNGA), receiving a Special Mention for participation and
+                performance.
+              </p>
+            </div>
+
+            <div className="flex shrink-0 items-center gap-3 border-t border-border pt-5 md:border-l md:border-t-0 md:pl-8 md:pt-0">
+              <Globe2 className="h-8 w-8 text-primary" aria-hidden />
+              <div>
+                <p className="ui-label text-muted-foreground">Delegation</p>
+                <p className="display text-2xl">Switzerland</p>
+              </div>
+            </div>
           </div>
         </div>
       </div>

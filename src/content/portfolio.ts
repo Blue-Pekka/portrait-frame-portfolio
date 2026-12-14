@@ -1,3 +1,4 @@
+
 import roverArt from "@/assets/rover-art.webp";
 import gestureArt from "@/assets/gesture-art.webp";
 import suspensionArt from "@/assets/suspension-art.webp";
@@ -12,7 +13,7 @@ export const person = {
   location: "Hyderabad, India",
   role: "Class XII · MPC · MS Junior College",
   intro:
-    "A Class XII student from Hyderabad applying to study engineering. I like building things that work — a robot rover, a gesture-controlled robot, and a short research paper on energy from car suspensions.",
+    "I'm interested in using technology to solve practical problems. From building autonomous and gesture-controlled robots to independently exploring engineering research and founding Aspiroute, I enjoy taking ideas beyond the drawing board and turning them into something real.",
   portrait: portrait,
 };
 
@@ -40,7 +41,7 @@ export const researchPaper = {
   venue: "Zenodo · October 2026",
   href: "https://doi.org/10.5281/zenodo.23158581",
   summary:
-    "A theoretical look at whether some of the energy in a car's suspension movement could be turned into electricity, using the elastic energy stored in the suspension spring. No physical experiments — the paper also discusses existing regenerative shock absorbers and the limits of a practical system.",
+    "An independent theoretical study exploring whether energy dissipated through vehicle suspension movement could be recovered and converted into electricity. The paper examines suspension dynamics, energy conversion principles, existing regenerative shock absorbers, and the practical limitations of such systems. The work is theoretical; no physical experiments were conducted.",
 };
 
 export const timeline = [
@@ -64,6 +65,20 @@ export const academicHonours = [
 
 export const activityGroups = [
   {
+    title: "Entrepreneurship & technology",
+    items: [
+      "Founder & Lead Developer of Aspiroute — a platform connecting students with volunteering opportunities, competitions, mentors, and organizations.",
+      "Developed an ESP32-based rover combining embedded electronics, sensing, and wireless control.",
+      "Built a computer-vision hand-gesture controller for a robot using Python, OpenCV, and MediaPipe.",
+    ],
+  },
+  {
+    title: "International engagement",
+    items: [
+      "Special Mention — D.A.R.E. International Youth Assembly 2026, UNGA, representing Switzerland.",
+    ],
+  },
+  {
     title: "Competitions & science fairs",
     items: [
       "First place, state-level science exhibition",
@@ -81,7 +96,10 @@ export const activityGroups = [
   },
   {
     title: "Beyond the classroom",
-    items: ["Competitive speedcuber; SFA India Nationals participant", "Teaches Rubik's Cube solving to other students"],
+    items: [
+      "Competitive speedcuber; SFA India Nationals participant",
+      "Teaches Rubik's Cube solving to other students",
+    ],
   },
   {
     title: "Ideas in development",
@@ -92,7 +110,11 @@ export const activityGroups = [
   },
 ];
 
-export type ProjectSlug = "esp32-rover" | "gesture-controller" | "suspension-energy";
+export type ProjectSlug =
+  | "esp32-rover"
+  | "gesture-controller"
+  | "suspension-energy"
+  | "aspiroute";
 
 export type Project = {
   slug: ProjectSlug;
@@ -121,7 +143,7 @@ export const projects: Project[] = [
     role: "Founder & Lead Engineer",
     tagline: "A field robot for disaster inspection and environmental mapping.",
     description:
-      "An experimental rover for disaster inspection and environmental mapping — one platform combining embedded electronics, sensing, motor control and a wireless link.",
+      "An experimental rover designed for disaster inspection and environmental mapping. The project brought together embedded electronics, sensor integration, motor control, mechanical design, and wireless communication in a single working platform.",
     image: roverArt,
     imageAlt: "Abstract orange chrome sculpture of a six-wheeled rover",
     heroImage: {
@@ -140,7 +162,7 @@ export const projects: Project[] = [
     category: "Artificial Intelligence / Computer Vision / Robotics",
     tagline: "Drive a robot with nothing but your hand.",
     description:
-      "A computer-vision system that steers the ESP32 rover with hand gestures — landmark tracking and gesture classification driving motion over Bluetooth Low Energy.",
+      "A computer-vision system that translates hand gestures into robot commands. Using OpenCV and MediaPipe, the system tracks hand landmarks, classifies gestures, and communicates the resulting commands to an ESP32 rover over Bluetooth Low Energy.",
     image: gestureArt,
     imageAlt: "Abstract fragmented robotic hand in red, blue and pink on purple",
     theme: "violet",
@@ -154,11 +176,34 @@ export const projects: Project[] = [
     category: "Independent Research / Energy Systems",
     tagline: "Where does the energy of a bumpy road go — and can we get it back?",
     description:
-      "Independent theoretical research on recovering energy from vehicle suspension — suspension dynamics, energy conversion and the limits of doing it.",
+      "Independent theoretical research exploring the possibility of recovering energy from vehicle suspension movement. The study examines suspension dynamics, energy conversion, existing regenerative systems, and the practical challenges involved.",
     image: suspensionArt,
     imageAlt: "Silver coil spring dissolving into flowing electric blue energy",
     theme: "electric",
     tech: ["Suspension dynamics", "Energy conversion", "Theoretical modelling", "Literature review"],
+  },
+  {
+    slug: "aspiroute",
+    index: "04",
+    title: "Aspiroute",
+    shortTitle: "Aspiroute",
+    category: "Entrepreneurship / Education Technology",
+    role: "Founder & Lead Developer",
+    tagline: "Connecting students with opportunities beyond the classroom.",
+    description:
+      "A student-focused platform designed to connect students with volunteering opportunities, competitions, events, mentors, and organizations. Built as a multi-role web application, Aspiroute brings together students, volunteers, mentors, and organizations in one place.",
+    image: "/aspiroute-case-study.svg",
+    imageAlt: "Aspiroute platform visual featuring its name and student opportunity themes",
+    theme: "electric",
+    tech: [
+      "React",
+      "TypeScript",
+      "TanStack Start",
+      "Supabase",
+      "Tailwind CSS",
+      "Groq",
+      "Tavily",
+    ],
   },
 ];
 

@@ -1,6 +1,10 @@
 import type { ProjectSlug } from "./portfolio";
 
-export type CaseSection = { kicker: string; heading: string; paragraphs: string[] };
+export type CaseSection = {
+  kicker: string;
+  heading: string;
+  paragraphs: string[];
+};
 
 export type CaseStudy = {
   status: string;
@@ -44,6 +48,7 @@ export const caseStudies: Record<ProjectSlug, CaseStudy> = {
       },
     ],
   },
+
   "gesture-controller": {
     status: "Working system",
     facts: [
@@ -77,6 +82,7 @@ export const caseStudies: Record<ProjectSlug, CaseStudy> = {
       },
     ],
   },
+
   "suspension-energy": {
     status: "Independent theoretical research",
     facts: [
@@ -114,6 +120,50 @@ export const caseStudies: Record<ProjectSlug, CaseStudy> = {
         heading: "Promising, with honest caveats.",
         paragraphs: [
           "Suspension motion is a genuine source of recoverable energy, with outcomes strongly dependent on road conditions, vehicle type and mechanism design. Conclusions here are qualitative and theoretical: real efficiency, durability, cost and handling effects would need modelling with real data and physical prototyping to confirm.",
+        ],
+      },
+    ],
+  },
+
+  aspiroute: {
+    status: "Live MVP",
+    facts: [
+      { label: "Role", value: "Founder & Lead Developer" },
+      { label: "Team", value: "5-member team" },
+      { label: "Platform", value: "Web application" },
+      { label: "Focus", value: "Student opportunities & community" },
+    ],
+    sections: [
+      {
+        kicker: "01 / The problem",
+        heading: "Opportunities exist, but discovering them isn't always easy.",
+        paragraphs: [
+          "Students often have to search across different platforms to find volunteering opportunities, competitions, events, mentors, and organizations.",
+          "Aspiroute was conceived to bring these opportunities closer together through one student-focused platform.",
+        ],
+      },
+      {
+        kicker: "02 / The product",
+        heading: "One platform for students and the people who support them.",
+        paragraphs: [
+          "Aspiroute connects students, volunteers, mentors, and organizations in a shared ecosystem.",
+          "The platform is designed to help students discover opportunities, explore organizations, and connect with people who can support their growth.",
+        ],
+      },
+      {
+        kicker: "03 / Building the platform",
+        heading: "Turning the idea into a working product.",
+        paragraphs: [
+          "I led the development of a multi-role web application with authentication and role-based experiences for students, mentors, volunteers, and organizations.",
+          "Core functionality includes volunteering opportunities and applications, public volunteer profiles, mentor requests, and organization verification. I also worked on AI-powered university recommendations using Groq and Tavily.",
+        ],
+      },
+      {
+        kicker: "04 / My role",
+        heading: "From concept to implementation.",
+        paragraphs: [
+          "As Founder and Lead Developer, I drive the product's direction and lead its technical development alongside a five-member team.",
+          "The experience has involved translating an idea into product decisions, building the underlying systems, and continuously refining the platform.",
         ],
       },
     ],
